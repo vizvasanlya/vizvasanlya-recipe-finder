@@ -1,14 +1,15 @@
 # Recipe Finder
 
-A meal discovery app for saving recipes, filtering by ingredients, planning weekly menus, and reducing food waste.
+Discover recipes, plan weekly meals, reduce food waste, and match meals with pantry ingredients.
 
-## Features
+## MVP features
 
-- Responsive dashboard layout
-- Interactive quick-add workflow
-- Filterable item list
-- Metric cards and insight panel
-- LocalStorage persistence for new items
+- Responsive single-page application
+- LocalStorage persistence
+- Search, filter, sort, and view switching
+- Add, edit, delete, complete, import, and export workflows
+- Metrics, details panel, activity log, and analytics view
+- Seed data tailored to the domain
 
 ## Run
 
@@ -16,4 +17,4 @@ A meal discovery app for saving recipes, filtering by ingredients, planning week
 npm start
 ```
 
-Open `http://localhost:5173` in a browser.
+Open `http://localhost:5173`.

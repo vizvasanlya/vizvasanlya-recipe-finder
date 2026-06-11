@@ -1,0 +1,115 @@
+{
+  "name": "vizvasanlya-recipe-finder",
+  "title": "Recipe Finder",
+  "subtitle": "Meals, pantry matches, and weekly plans",
+  "eyebrow": "Food MVP",
+  "initial": "RF",
+  "accent": "#ca8a04",
+  "description": "Discover recipes, plan weekly meals, reduce food waste, and match meals with pantry ingredients.",
+  "metrics": [
+    {
+      "label": "Total recipes",
+      "delta": "Menu",
+      "type": "count"
+    },
+    {
+      "label": "Planned meals",
+      "delta": "Week",
+      "type": "count"
+    },
+    {
+      "label": "Pantry match rate",
+      "delta": "Waste",
+      "type": "percent"
+    },
+    {
+      "label": "High priority",
+      "delta": "Shop",
+      "type": "count"
+    },
+    {
+      "label": "Meal budget",
+      "delta": "Spend",
+      "type": "currency"
+    }
+  ],
+  "statuses": [
+    "Quick",
+    "Dinner",
+    "Family",
+    "Breakfast",
+    "Prep"
+  ],
+  "resources": [
+    {
+      "title": "Lemon chickpea bowl",
+      "owner": "Weeknight",
+      "status": "Quick",
+      "priority": "High",
+      "dueDate": "2026-06-14",
+      "value": 18,
+      "detail": "Fast pantry-first dinner with greens and yogurt sauce.",
+      "notes": "Use canned chickpeas and leftover herbs."
+    },
+    {
+      "title": "Mushroom risotto",
+      "owner": "Dinner",
+      "status": "Dinner",
+      "priority": "Medium",
+      "dueDate": "2026-06-17",
+      "value": 26,
+      "detail": "Comfort meal with low-waste prep and frozen stock.",
+      "notes": "Prep mushrooms ahead for faster cooking."
+    },
+    {
+      "title": "Chicken taco meal prep",
+      "owner": "Family",
+      "status": "Family",
+      "priority": "High",
+      "dueDate": "2026-06-16",
+      "value": 42,
+      "detail": "Flexible taco bar for lunches and dinners.",
+      "notes": "Double seasoning and freeze half."
+    },
+    {
+      "title": "Berry overnight oats",
+      "owner": "Breakfast",
+      "status": "Breakfast",
+      "priority": "Low",
+      "dueDate": "2026-06-15",
+      "value": 12,
+      "detail": "Make-ahead breakfast with fruit and protein.",
+      "notes": "Prepare four jars for the week."
+    },
+    {
+      "title": "Pantry cleanout soup",
+      "owner": "Waste",
+      "status": "Prep",
+      "priority": "Critical",
+      "dueDate": "2026-06-15",
+      "value": 16,
+      "detail": "Use vegetables nearing expiration in a flexible soup.",
+      "notes": "Check fridge before grocery run."
+    },
+    {
+      "title": "Sheet-pan salmon",
+      "owner": "Healthy",
+      "status": "Dinner",
+      "priority": "Medium",
+      "dueDate": "2026-06-21",
+      "value": 34,
+      "detail": "Simple salmon dinner with roasted vegetables.",
+      "notes": "Swap vegetables based on what is on hand."
+    }
+  ],
+  "activity": [
+    {
+      "text": "Built pantry-first recipe list.",
+      "at": "2026-06-10T15:10:00Z"
+    },
+    {
+      "text": "Added weekly meal plan.",
+      "at": "2026-06-08T19:30:00Z"
+    }
+  ]
+}
